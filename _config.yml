@@ -5,32 +5,19 @@ description: >- # this means to ignore newlines until "baseurl:"
 baseurl: "" # the subpath of your site, e.g. /blog
 
 header_pages:
-   - publications.md
-   - software.md
-   - contact-info.md
-   - outreach.md
+- publications.md
+- software.md
+- contact-info.md
+- outreach.md
 
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-github_username:  amilkey1
+url: "https://amilkey1.github.io"
+github_username: amilkey1
 
 # Build settings
 markdown: kramdown
 theme: minima
-#theme: jekyll-theme-tactile
 plugins:
-  - jekyll-feed
-  - jekyll-gist
-  - jemoji
+- jekyll-feed
+- jekyll-gist
+- jemoji
 google_analytics: G-XXXXXXXXXX
-
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
