@@ -1,10 +1,3 @@
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M3H68DNV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-
 ---
 title: Contact Info
 layout: default
